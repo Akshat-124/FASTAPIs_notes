@@ -4,9 +4,7 @@ Welcome to my **FastAPI Notes** repository! 🚀
 
 This repository is dedicated to my daily learnings and notes as I dive into **FastAPI** for Machine Learning engineering.
 
-## 📚 Contents
 
-* **[Day 1: Introduction & Why APIs Matter](01_FastAPI_Intro.md)** - What an API is, monolithic vs modern architectures, and the importance of APIs in exposing Machine Learning models to the outside world.
 
 ## 🎯 Goals
 
